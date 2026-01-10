@@ -18,7 +18,7 @@ class Login extends StatelessWidget {
       body: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Lottie.asset("assets/images/Books.json", height:90),
+          Lottie.asset("assets/images/Books.json", height: 90),
           //Welcome Text
           Text(
             "Content de vous revoir, vous nous avez manqué",
